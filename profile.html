@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>My Profile | CampusSathi</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<main class="page-content">
+  <section class="page-heading"><div><p class="eyebrow">Your campus account</p><h1>My Profile</h1><p class="page-description">Keep your student details up to date.</p></div></section>
+  <section class="card"><div class="profile-head"><div class="profile-avatar">AR</div><div><h2 id="profile-display-name" style="margin:0">Ali Raza</h2><p style="margin:4px 0">BS Computer Science · Semester 5</p><span class="pill blue">Student</span></div></div></section>
+  <section class="grid grid-2" style="margin-top:18px">
+    <form class="card" id="profile-form"><h2>Profile information</h2><div class="form-grid">
+      <div class="field"><label for="profile-name">Full name</label><input id="profile-name" value="Ali Raza"></div>
+      <div class="field"><label for="profile-roll">Roll number</label><input id="profile-roll" value="CSC-2023-12045" readonly></div>
+      <div class="field"><label for="profile-department">Department</label><input id="profile-department" value="Computer Science"></div>
+      <div class="field"><label for="profile-semester">Semester</label><select id="profile-semester"><option>Semester 5</option><option>Semester 4</option><option>Semester 6</option></select></div>
+    </div><div class="button-row" style="margin-top:15px"><button class="button">Update profile</button><span class="muted" id="profile-feedback" aria-live="polite"></span></div></form>
+    <section class="card"><h2>Account details</h2><div class="list">
+      <div class="list-row"><div><span class="list-title">Email</span><p>student@students.comsats.edu.pk</p></div><span class="pill">Verified</span></div>
+      <div class="list-row"><div><span class="list-title">Security</span><p>Manage password and sign-in preferences</p></div><a class="button secondary small" href="login.html">Settings</a></div>
+      <div class="list-row"><div><span class="list-title">Notifications</span><p>Campus and academic updates</p></div><a class="button secondary small" href="notifications.html">View</a></div>
+    </div></section>
+  </section>
+</main></body></html>
