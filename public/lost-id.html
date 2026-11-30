@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Lost ID Recovery | CampusSathi</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<main class="page-content">
+  <section class="page-heading"><div><p class="eyebrow">Lost something?</p><h1>Lost ID Card Recovery</h1><p class="page-description">Report a found campus ID card or safely check whether an ID has been found.</p></div></section>
+  <div class="grid grid-2">
+    <section class="card"><h2>Check or report an ID card</h2><p>Upload a clear photo. For privacy, hide sensitive details before sharing.</p>
+      <label class="drop-zone" id="drop-zone" for="id-upload"><span><span class="drop-icon">🪪</span><br><strong id="file-label">Drag &amp; drop an ID image or choose a file</strong><br><small class="muted">JPG or PNG · your image will be uploaded when you submit the report</small></span><input id="id-upload" type="file" accept="image/*"></label>
+      <p class="muted" id="upload-result" aria-live="polite"></p>
+      <form data-demo="Demo report saved locally for this session." style="margin-top:14px"><div class="form-grid"><div class="field"><label for="id-name">Name on card (optional)</label><input id="id-name" placeholder="Student name"></div><div class="field"><label for="id-roll">Roll number (optional)</label><input id="id-roll" placeholder="e.g. CSC-2023-12045"></div></div><button class="button" style="margin-top:14px">Submit report</button><p class="muted" data-output aria-live="polite"></p></form>
+    </section>
+    <section class="card"><h2>How recovery works</h2><div class="list">
+      <div class="list-row"><div><span class="list-title">1. Share a report</span><p>Add an ID image or card details.</p></div><span class="stat-icon">📷</span></div>
+      <div class="list-row"><div><span class="list-title">2. Match safely</span><p>Check reports for a possible match.</p></div><span class="stat-icon">🔎</span></div>
+      <div class="list-row"><div><span class="list-title">3. Collect from campus</span><p>Verify ownership with campus staff.</p></div><span class="stat-icon">🤝</span></div>
+    </div><div class="divider"></div><p><strong>Privacy first:</strong> This demo does not send files to a server. Never post passwords, personal phone numbers, or full card details publicly.</p></section>
+  </div>
+</main></body></html>

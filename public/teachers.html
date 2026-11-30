@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Teacher Finder | CampusSathi</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<main class="page-content">
+  <section class="page-heading"><div><p class="eyebrow">Find the right office</p><h1>Teacher Availability Finder</h1><p class="page-description">Search faculty availability by name or department.</p></div></section>
+  <section class="card"><div class="form-grid"><div class="field"><label for="teacher-search">Search teacher</label><input id="teacher-search" type="search" placeholder="Search by name or subject"></div><div class="field"><label for="department-filter">Department</label><select id="department-filter"><option>All Departments</option><option>Computer Science</option><option>Software Engineering</option><option>Mathematics</option></select></div></div></section>
+  <section class="grid grid-2" style="margin-top:18px">
+    <article class="teacher-card" data-department="Computer Science"><div class="teacher-avatar">AK</div><div style="flex:1"><h3>Dr. Ayesha Khan</h3><p>Computer Science · Office C-205</p></div><span class="pill">Available</span></article>
+    <article class="teacher-card" data-department="Software Engineering"><div class="teacher-avatar">AR</div><div style="flex:1"><h3>Dr. Ahmed Raza</h3><p>Software Engineering · Office E-103</p></div><span class="pill orange">In class</span></article>
+    <article class="teacher-card" data-department="Mathematics"><div class="teacher-avatar">FI</div><div style="flex:1"><h3>Dr. Fatima Iqbal</h3><p>Mathematics · Office M-101</p></div><span class="pill">Available</span></article>
+    <article class="teacher-card" data-department="Computer Science"><div class="teacher-avatar">HM</div><div style="flex:1"><h3>Mr. Hamza Malik</h3><p>Computer Science · Office C-214</p></div><span class="pill blue">By appointment</span></article>
+  </section>
+  <p class="muted">Availability shown is a sample. Please confirm office hours with your department.</p>
+</main></body></html>

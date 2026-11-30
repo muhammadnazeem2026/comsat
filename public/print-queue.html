@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Print Queue | CampusSathi</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<main class="page-content">
+  <section class="page-heading"><div><p class="eyebrow">Print without the wait</p><h1>Print Queue System</h1><p class="page-description">Prepare a print job and get a queue token. Print jobs are uploaded to the CampusSathi server for queue tracking; printer integration is not included.</p></div></section>
+  <div class="grid grid-2">
+    <section class="card"><h2>New print job</h2><form id="print-form">
+      <div class="field"><label for="print-file">Document</label><input id="print-file" type="file" accept=".pdf,.doc,.docx" required></div>
+      <div class="form-grid" style="margin-top:14px"><div class="field"><label for="print-type">Print type</label><select id="print-type"><option>Black &amp; white</option><option>Color</option></select></div><div class="field"><label for="print-copies">Copies</label><input id="print-copies" type="number" min="1" max="50" value="1"></div><div class="field"><label for="print-pages">Pages</label><select id="print-pages"><option>All pages</option><option>Current page</option></select></div><div class="field"><label for="print-location">Print shop</label><select id="print-location"><option>Main Print Shop</option><option>Library Print Desk</option></select></div></div>
+      <button class="button" style="margin-top:16px">Generate queue token</button>
+    </form></section>
+    <section class="card"><h2>Your queue ticket</h2><div class="queue-token"><span>Queue position</span><strong id="print-position">—</strong></div><div class="result-box" id="print-ticket" style="margin-top:14px" hidden><span class="muted">Your token</span><strong class="result-number" id="print-token">PS-0000</strong><span class="pill">In queue</span></div><p id="print-status" aria-live="polite">Submit a print job to receive a sample token.</p><div class="divider"></div><p>Estimated cost: <strong>Rs. 20</strong> · Your document is not uploaded by this demo.</p></section>
+  </div>
+</main></body></html>

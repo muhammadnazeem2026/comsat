@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Past Papers | CampusSathi</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head><body>
+<main class="page-content">
+  <section class="page-heading"><div><p class="eyebrow">Study smarter</p><h1>Past Papers &amp; Notes Bank</h1><p class="page-description">Find study material for your subjects, shared with your campus community.</p></div></section>
+  <section class="card"><h2>Find your study material</h2><div class="form-grid">
+    <div class="field"><label for="paper-subject">Subject or keyword</label><input id="paper-subject" type="search" placeholder="e.g. Data Structures"></div>
+    <div class="field"><label for="paper-department">Department</label><select id="paper-department"><option>All Departments</option><option>Computer Science</option><option>Software Engineering</option><option>Business Administration</option></select></div>
+    <div class="field"><label for="paper-semester">Semester</label><select id="paper-semester"><option>All Semesters</option><option>Semester 1</option><option>Semester 2</option><option>Semester 3</option><option>Semester 4</option></select></div>
+    <div class="field"><label for="paper-type">Material type</label><select id="paper-type"><option>All material</option><option>Past paper</option><option>Lecture notes</option></select></div>
+  </div><button class="button" style="margin-top:14px" id="paper-search">Search materials</button></section>
+  <section class="grid grid-3" style="margin-top:18px" id="paper-list">
+    <article class="card paper-card"><div class="stat-icon">📄</div><h2 style="margin-top:12px">Data Structures</h2><p>Past paper · Fall 2024 · Semester 3</p><div class="button-row"><span class="pill blue">Computer Science</span><button class="button small" data-download>Download</button></div></article>
+    <article class="card paper-card"><div class="stat-icon">📄</div><h2 style="margin-top:12px">Programming Fundamentals</h2><p>Lecture notes · Spring 2025 · Semester 1</p><div class="button-row"><span class="pill blue">Computer Science</span><button class="button small" data-download>Download</button></div></article>
+    <article class="card paper-card"><div class="stat-icon">📄</div><h2 style="margin-top:12px">Database Systems</h2><p>Past paper · Fall 2024 · Semester 5</p><div class="button-row"><span class="pill blue">Software Engineering</span><button class="button small" data-download>Download</button></div></article>
+  </section>
+  <p class="muted" id="paper-feedback" aria-live="polite"></p>
+  <section class="card" style="margin-top:18px"><h2>Share your notes</h2><p>Help classmates prepare by contributing useful course material.</p><label class="drop-zone" for="notes-upload"><span><span class="drop-icon">☁</span><br><strong>Choose a PDF or DOC file to upload</strong><br><small class="muted">Demo only — files stay on your device.</small></span><input id="notes-upload" type="file" accept=".pdf,.doc,.docx"></label><p id="notes-upload-name" class="muted" aria-live="polite"></p></section>
+</main></body></html>
